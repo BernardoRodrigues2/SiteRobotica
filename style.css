@@ -1,4 +1,4 @@
-/* Variáveis de cores - Paleta institucional técnica */
+
 :root {
     --azul-escuro: #003366;
     --azul-claro: #0066cc;
@@ -11,7 +11,6 @@
     --transicao: all 0.3s ease;
 }
 
-/* Reset básico e configurações gerais */
 * {
     margin: 0;
     padding: 0;
@@ -34,7 +33,6 @@ ul {
     list-style: none;
 }
 
-/* Classes utilitárias */
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -61,7 +59,6 @@ ul {
     padding-bottom: 10px;
 }
 
-/* Cabeçalho */
 .cabecalho {
     background-color: var(--azul-escuro);
     color: var(--branco);
@@ -83,7 +80,6 @@ ul {
     letter-spacing: 1px;
 }
 
-/* Navegação */
 #menu {
     display: flex;
     gap: 20px;
@@ -126,16 +122,15 @@ ul {
     position: relative;
 }
 
-/* Banner Principal */
 #banner {
-    background-color: var(--azul-claro); /* Fallback temporário antes das imagens */
+    background-color: var(--azul-claro);
     height: 300px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: var(--branco);
     text-align: center;
-    background-image: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.7)); /* Adicionar URL de imagem futuramente via in-line ou style.css*/
+    background-image: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.7));
     background-size: cover;
     background-position: center;
 }
@@ -145,7 +140,6 @@ ul {
     margin-bottom: 10px;
 }
 
-/* Seção Sobre / Informações */
 #sobre {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -183,7 +177,6 @@ ul {
     font-size: 1.3rem;
 }
 
-/* Grid de Cards - Modelos de Robôs */
 .grid-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -242,7 +235,6 @@ ul {
     flex-grow: 1;
 }
 
-/* Botões */
 .btn {
     display: inline-block;
     background-color: var(--azul-claro);
@@ -260,7 +252,6 @@ ul {
     background-color: var(--azul-escuro);
 }
 
-/* Páginas Internas de Robôs */
 .robo-detalhes {
     margin-top: 30px;
     margin-bottom: 30px;
@@ -284,7 +275,7 @@ ul {
     display: block;
     border-radius: 8px;
     box-shadow: var(--sombra);
-    background-color: var(--cinza-claro); /* fallback */
+    background-color: var(--cinza-claro); 
     min-height: 300px;
 }
 
@@ -323,7 +314,6 @@ ul {
     margin-bottom: 8px;
 }
 
-/* Modelos Comerciais Grid */
 .comerciais-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -365,7 +355,6 @@ ul {
     font-style: italic;
 }
 
-/* Botão de Voltar */
 .btn-voltar {
     display: inline-block;
     margin-bottom: 20px;
@@ -376,7 +365,6 @@ ul {
     text-decoration: underline;
 }
 
-/* Rodapé */
 .rodape {
     background-color: var(--azul-escuro);
     color: var(--branco);
@@ -390,7 +378,6 @@ ul {
     font-size: 0.9rem;
 }
 
-/* Botão Voltar ao Topo */
 #btn-topo {
     display: none;
     position: fixed;
@@ -413,7 +400,6 @@ ul {
     background-color: var(--azul-escuro);
 }
 
-/* Media Queries (Responsividade) */
 @media (max-width: 768px) {
     .header-container {
         flex-direction: column;

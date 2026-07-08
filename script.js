@@ -1,7 +1,7 @@
-// Aguarda o carregamento completo do DOM
+
 document.addEventListener('DOMContentLoaded', () => {
     
-    // --- Funcionalidade 1: Menu Responsivo ---
+  
     const btnMobile = document.getElementById('btn-mobile');
     const menu = document.getElementById('menu');
 
@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function toggleMenu(event) {
         if (event.type === 'touchstart') {
-            event.preventDefault(); // Evita o duplo clique (click e touch) no mobile
+            event.preventDefault(); 
         }
         menu.classList.toggle('active');
         const active = menu.classList.contains('active');
@@ -26,8 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // --- Funcionalidade 2: Scroll Suave para links internos ---
-    // Seleciona links apenas na página inicial (onde os IDs existem)
+ 
+
     const isIndex = window.location.pathname.endsWith('index.html') || window.location.pathname.endsWith('/');
     
     if (isIndex) {
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- Funcionalidade 3: Botão "Voltar ao topo" ---
+ 
     const btnTopo = document.getElementById('btn-topo');
 
     window.addEventListener('scroll', () => {
